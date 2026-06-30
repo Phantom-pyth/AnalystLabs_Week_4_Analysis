@@ -13,15 +13,17 @@ This project applies supervised learning to two labeled datasets: a **regression
 ## 📁 Repository Structure
 
 ```
-week4-supervised-learning/
-│
-├── Housing_Cleaned.csv                  # Cleaned dataset (Week 1)
-├── Titanic_Cleaned.csv                  # Cleaned dataset (Week 1)
-├── Week4_Supervised_Learning.ipynb      # Full notebook: both tasks
-├── Week4_Model_Evaluation_Report.docx   # Model evaluation report
-└── README.md                            # This file
-```
+# AnalystLabs_Week_4_Analysis
 
+## Repository Structure
+
+| File | Description |
+|------|-------------|
+| 📄 `Housing_Cleaned.csv` | Cleaned Housing dataset from Week 1 used for the Linear Regression model. |
+| 📄 `Titanic_Cleaned.csv` | Cleaned Titanic dataset from Week 1 used for the Logistic Regression model. |
+| 📓 `Week4_Supervised_Learning.ipynb` | Complete Jupyter Notebook containing data preprocessing, feature engineering, model building, evaluation, and visualizations for both projects. |
+| 📝 `Week4_Model_Evaluation_Report.docx` | Detailed report summarizing model performance, evaluation metrics, key findings, and recommendations. |
+| 📘 `README.md` | Documentation providing the project overview, repository structure, objectives, and usage instructions. |
 **Dataset links:**
 - [House Prices Dataset (Kaggle)](https://www.kaggle.com/datasets/yasserh/housing-prices-dataset)
 - [Titanic Dataset (Kaggle)](https://www.kaggle.com/c/titanic/data)
